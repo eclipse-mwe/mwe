@@ -6,7 +6,7 @@
     forceOverwrite="true" modelName="Mwe2" updateClasspath="false" rootExtendsClass="org.eclipse.emf.ecore.impl.MinimalEObjectImpl$Container"
     importerID="org.eclipse.emf.importer.ecore" complianceLevel="8.0" copyrightFields="false"
     editPluginID="org.eclipse.emf.mwe2.language.edit" editorPluginID="org.eclipse.emf.mwe2.language.editor"
-    runtimeVersion="2.12" usedGenPackages="../../org.eclipse.xtext.common.types/model/JavaVMTypes.genmodel#//types">
+    runtimeVersion="2.44" usedGenPackages="../../org.eclipse.xtext.common.types/model/JavaVMTypes.genmodel#//types">
   <foreignModel>Mwe2.ecore</foreignModel>
   <genPackages prefix="Mwe2" basePackage="org.eclipse.emf.mwe2.language" disposableProviderFactory="true"
       ecorePackage="Mwe2.ecore#/">
